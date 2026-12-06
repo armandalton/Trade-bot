@@ -9,7 +9,7 @@
     "slippage_rate": 0.0003,
     "rr": 2.0
   },
-  "created_utc": "2026-11-29T07:51:15+00:00",
+  "created_utc": "2026-12-06T08:03:56+00:00",
   "approved": false,
   "chosen_rr": 2.0,
   "thresholds": {},
@@ -28,111 +28,111 @@
     ]
   },
   "reasons": [
-    "[حالت برگشت] روی اعتبارسنجی هم میانگین نتیجه منفی بود (-0.42R)؛ این حالت غیرفعال شد",
-    "[حالت شکست] روی اعتبارسنجی هم میانگین نتیجه منفی بود (-0.29R)؛ این حالت غیرفعال شد",
+    "[حالت برگشت] روی اعتبارسنجی هم میانگین نتیجه منفی بود (-0.36R)؛ این حالت غیرفعال شد",
+    "[حالت شکست] روی اعتبارسنجی هم میانگین نتیجه منفی بود (-0.38R)؛ این حالت غیرفعال شد",
     "هیچ‌کدام از دو حالت (برگشت/شکست) روی اعتبارسنجی آستانه سودده نداشت"
   ],
   "bounds_ms": {
-    "start": 1780135560000.0,
-    "train_end": 1789616664000.0,
-    "val_end": 1792777032000.0,
-    "end": 1795937400000.0
+    "start": 1780743360000.0,
+    "train_end": 1790222736000.0,
+    "val_end": 1793382528000.0,
+    "end": 1796542320000.0
   },
   "counts": {
     "bnb_usdt": {
-      "valid_reversal": 6213,
-      "weak_reversal": 9250,
-      "true_break": 15076,
-      "false_break": 259,
+      "valid_reversal": 6138,
+      "weak_reversal": 9274,
+      "true_break": 15030,
+      "false_break": 272,
       "valid_breakout": 0,
       "weak_breakout": 0,
       "failed_breakout": 0,
       "whipsaw": 0,
-      "total": 15422,
-      "react_reversal": 5404,
-      "react_breakout": 6454,
-      "react_neutral": 3564,
+      "total": 15374,
+      "react_reversal": 5379,
+      "react_breakout": 6423,
+      "react_neutral": 3572,
       "cost_rejected": 0,
-      "pending_or_gap": 23,
+      "pending_or_gap": 17,
       "ambiguous": 1,
-      "longs": 7695,
+      "longs": 7647,
       "shorts": 7727
     },
     "btc_usdt": {
-      "valid_reversal": 5815,
-      "weak_reversal": 10202,
-      "true_break": 14182,
-      "false_break": 309,
+      "valid_reversal": 5850,
+      "weak_reversal": 10006,
+      "true_break": 14166,
+      "false_break": 400,
       "valid_breakout": 0,
       "weak_breakout": 0,
       "failed_breakout": 0,
       "whipsaw": 0,
-      "total": 15272,
-      "react_reversal": 5200,
-      "react_breakout": 6493,
-      "react_neutral": 3579,
+      "total": 15231,
+      "react_reversal": 5211,
+      "react_breakout": 6480,
+      "react_neutral": 3540,
       "cost_rejected": 0,
-      "pending_or_gap": 18,
+      "pending_or_gap": 20,
       "ambiguous": 21,
-      "longs": 7383,
-      "shorts": 7889
+      "longs": 7376,
+      "shorts": 7855
     },
     "eth_usdt": {
-      "valid_reversal": 7791,
-      "weak_reversal": 6933,
-      "true_break": 16572,
-      "false_break": 602,
+      "valid_reversal": 7825,
+      "weak_reversal": 6791,
+      "true_break": 16642,
+      "false_break": 662,
       "valid_breakout": 0,
       "weak_breakout": 0,
       "failed_breakout": 0,
       "whipsaw": 0,
-      "total": 15960,
-      "react_reversal": 5749,
-      "react_breakout": 6697,
-      "react_neutral": 3514,
+      "total": 15982,
+      "react_reversal": 5761,
+      "react_breakout": 6695,
+      "react_neutral": 3526,
       "cost_rejected": 0,
-      "pending_or_gap": 11,
+      "pending_or_gap": 22,
       "ambiguous": 10,
-      "longs": 7855,
-      "shorts": 8105
+      "longs": 7871,
+      "shorts": 8111
     },
     "sol_usdt": {
-      "valid_reversal": 8715,
-      "weak_reversal": 3984,
-      "true_break": 18275,
-      "false_break": 844,
+      "valid_reversal": 8745,
+      "weak_reversal": 3884,
+      "true_break": 18352,
+      "false_break": 867,
       "valid_breakout": 0,
       "weak_breakout": 0,
       "failed_breakout": 0,
       "whipsaw": 0,
-      "total": 15921,
-      "react_reversal": 5721,
-      "react_breakout": 6045,
-      "react_neutral": 4155,
+      "total": 15943,
+      "react_reversal": 5724,
+      "react_breakout": 6065,
+      "react_neutral": 4154,
       "cost_rejected": 0,
-      "pending_or_gap": 12,
+      "pending_or_gap": 19,
       "ambiguous": 1,
-      "longs": 7867,
-      "shorts": 8054
+      "longs": 7853,
+      "shorts": 8090
     },
     "xrp_usdt": {
-      "valid_reversal": 8172,
-      "weak_reversal": 4792,
-      "true_break": 17228,
-      "false_break": 934,
+      "valid_reversal": 8166,
+      "weak_reversal": 4735,
+      "true_break": 17251,
+      "false_break": 952,
       "valid_breakout": 0,
       "weak_breakout": 0,
       "failed_breakout": 0,
       "whipsaw": 0,
-      "total": 15575,
-      "react_reversal": 5668,
-      "react_breakout": 6072,
-      "react_neutral": 3835,
+      "total": 15572,
+      "react_reversal": 5643,
+      "react_breakout": 6088,
+      "react_neutral": 3841,
       "cost_rejected": 0,
-      "pending_or_gap": 12,
+      "pending_or_gap": 20,
       "ambiguous": 5,
-      "longs": 7711,
-      "shorts": 7864
+      "longs": 7709,
+      "shorts": 7863
     }
   },
   "data_quality": {
@@ -396,79 +396,73 @@
     },
     "3.0": {
       "rr": 3.0,
-      "thresholds": {
-        "REVERSAL": 0.3
-      },
+      "thresholds": {},
       "gates_ok": false,
       "gate_reasons": [
-        "فقط 33 سیگنال در آزمون (حداقل 100 لازم است)",
-        "Win Rate آزمون 30.3% (کمتر از 50%)",
-        "Profit Factor آزمون 0.79 (کمتر از 1.4)",
-        "میانگین نتیجه هر معامله پس از کارمزد منفی یا صفر است",
-        "Drawdown پورتفوی آزمون 6.0% (سقف 6%)"
+        "هیچ‌کدام از دو حالت (برگشت/شکست) روی اعتبارسنجی آستانه سودده نداشت"
       ],
       "signals": {
         "train": {
-          "n": 114,
-          "win_rate": 0.5175438596491229,
-          "mean_r": 0.6459736055516679,
-          "pf": 1.9371428943120723
+          "n": 0,
+          "win_rate": null,
+          "mean_r": null,
+          "pf": null
         },
         "val": {
-          "n": 36,
-          "win_rate": 0.3888888888888889,
-          "mean_r": 0.1408084219930711,
-          "pf": 1.1598746922823855
+          "n": 0,
+          "win_rate": null,
+          "mean_r": null,
+          "pf": null
         },
         "test": {
-          "n": 33,
-          "win_rate": 0.30303030303030304,
-          "mean_r": -0.2070093092791297,
-          "pf": 0.7935455352568681
+          "n": 0,
+          "win_rate": null,
+          "mean_r": null,
+          "pf": null
         }
       },
       "segments": {
         "train": {
-          "trades": 69,
-          "long": 19,
-          "short": 50,
-          "wins": 40,
-          "losses": 29,
-          "win_rate": 0.5797101449275363,
-          "net_pnl": 689.2866216935322,
-          "profit_factor": 2.3304138758334942,
-          "max_dd_pct": 0.03595673780015064,
-          "avg_win": 30.184650370822588,
-          "avg_loss": -17.865496315150732
+          "trades": 0,
+          "long": 0,
+          "short": 0,
+          "wins": 0,
+          "losses": 0,
+          "win_rate": null,
+          "net_pnl": 0.0,
+          "profit_factor": null,
+          "max_dd_pct": 0.0,
+          "avg_win": null,
+          "avg_loss": null
         },
         "val": {
-          "trades": 26,
-          "long": 2,
-          "short": 24,
-          "wins": 12,
-          "losses": 14,
-          "win_rate": 0.46153846153846156,
-          "net_pnl": 111.0200164613121,
-          "profit_factor": 1.5440028920586968,
-          "max_dd_pct": 0.03869766659220591,
-          "avg_win": 26.258320343968375,
-          "avg_loss": -14.577130547593452
+          "trades": 0,
+          "long": 0,
+          "short": 0,
+          "wins": 0,
+          "losses": 0,
+          "win_rate": null,
+          "net_pnl": 0.0,
+          "profit_factor": null,
+          "max_dd_pct": 0.0,
+          "avg_win": null,
+          "avg_loss": null
         },
         "test": {
-          "trades": 19,
-          "long": 4,
-          "short": 15,
-          "wins": 4,
-          "losses": 15,
-          "win_rate": 0.21052631578947367,
-          "net_pnl": -109.99620585381406,
-          "profit_factor": 0.4851855401787807,
-          "max_dd_pct": 0.06043297375712702,
-          "avg_win": 25.916409075481553,
-          "avg_loss": -14.244122810382684
+          "trades": 0,
+          "long": 0,
+          "short": 0,
+          "wins": 0,
+          "losses": 0,
+          "win_rate": null,
+          "net_pnl": 0.0,
+          "profit_factor": null,
+          "max_dd_pct": 0.0,
+          "avg_win": null,
+          "avg_loss": null
         }
       },
-      "break_even": 0.36043168989554486,
+      "break_even": null,
       "eligible": true,
       "chosen": false
     }
@@ -476,13 +470,13 @@
   "kinds": {
     "REVERSAL": {
       "n_setups": {
-        "train": 46395,
-        "val": 15744,
-        "test": 15852
+        "train": 46747,
+        "val": 15379,
+        "test": 15815
       },
       "thr": null,
       "reasons": [
-        "روی اعتبارسنجی هم میانگین نتیجه منفی بود (-0.42R)؛ این حالت غیرفعال شد"
+        "روی اعتبارسنجی هم میانگین نتیجه منفی بود (-0.36R)؛ این حالت غیرفعال شد"
       ],
       "signals": {
         "train": {
@@ -493,10 +487,10 @@
             "pf": null
           },
           "all": {
-            "n": 46395,
-            "win_rate": 0.32236232352624206,
-            "mean_r": -0.4293068432320472,
-            "pf": 0.49044170498124
+            "n": 46747,
+            "win_rate": 0.31957130938883777,
+            "mean_r": -0.4380885906273534,
+            "pf": 0.48190569958267465
           }
         },
         "val": {
@@ -507,10 +501,10 @@
             "pf": null
           },
           "all": {
-            "n": 15744,
-            "win_rate": 0.3173272357723577,
-            "mean_r": -0.4468012796028878,
-            "pf": 0.4756628734515388
+            "n": 15379,
+            "win_rate": 0.32797971259509723,
+            "mean_r": -0.41709750581408694,
+            "pf": 0.5015594490664885
           }
         },
         "test": {
@@ -521,25 +515,25 @@
             "pf": null
           },
           "all": {
-            "n": 15852,
-            "win_rate": 0.3426066111531668,
-            "mean_r": -0.39316024171461933,
-            "pf": 0.5516778422956541
+            "n": 15815,
+            "win_rate": 0.33841289914638,
+            "mean_r": -0.40345224348028036,
+            "pf": 0.5481098911981823
           }
         }
       },
-      "brier": 0.19638736871617204,
+      "brier": 0.1985698103908951,
       "calibrated": true
     },
     "BREAKOUT": {
       "n_setups": {
-        "train": 46388,
-        "val": 15742,
-        "test": 15852
+        "train": 46748,
+        "val": 15390,
+        "test": 15815
       },
       "thr": null,
       "reasons": [
-        "روی اعتبارسنجی هم میانگین نتیجه منفی بود (-0.29R)؛ این حالت غیرفعال شد"
+        "روی اعتبارسنجی هم میانگین نتیجه منفی بود (-0.38R)؛ این حالت غیرفعال شد"
       ],
       "signals": {
         "train": {
@@ -550,10 +544,10 @@
             "pf": null
           },
           "all": {
-            "n": 46388,
-            "win_rate": 0.31973786324049325,
-            "mean_r": -0.4377157150509805,
-            "pf": 0.48258079783359176
+            "n": 46748,
+            "win_rate": 0.3173183879524258,
+            "mean_r": -0.44543241986204346,
+            "pf": 0.4752871582524343
           }
         },
         "val": {
@@ -564,10 +558,10 @@
             "pf": null
           },
           "all": {
-            "n": 15742,
-            "win_rate": 0.32397408207343414,
-            "mean_r": -0.43446845688727187,
-            "pf": 0.4863648600221323
+            "n": 15390,
+            "win_rate": 0.33118908382066276,
+            "mean_r": -0.41358904370727595,
+            "pf": 0.5039460104316678
           }
         },
         "test": {
@@ -578,14 +572,14 @@
             "pf": null
           },
           "all": {
-            "n": 15852,
-            "win_rate": 0.33516275548826646,
-            "mean_r": -0.40893788500049844,
-            "pf": 0.5365213753427662
+            "n": 15815,
+            "win_rate": 0.32696806828959846,
+            "mean_r": -0.42969208978850726,
+            "pf": 0.5240043491052236
           }
         }
       },
-      "brier": 0.19385531709430054,
+      "brier": 0.1953435250174564,
       "calibrated": true
     }
   },
@@ -702,28 +696,28 @@
     },
     "all_setups": {
       "train": {
-        "n": 92783,
-        "win_rate": 0.32105019238438076,
-        "mean_r": -0.43351096193845545,
-        "pf": 0.4865035128999198
+        "n": 93495,
+        "win_rate": 0.3184448366222793,
+        "mean_r": -0.44176054451861263,
+        "pf": 0.4785898899590673
       },
       "val": {
-        "n": 31486,
-        "win_rate": 0.3206504478180779,
-        "mean_r": -0.44063525993734665,
-        "pf": 0.48099381145169606
+        "n": 30769,
+        "win_rate": 0.32958497188728914,
+        "mean_r": -0.41534264761837625,
+        "pf": 0.5027509800264366
       },
       "test": {
-        "n": 31704,
-        "win_rate": 0.33888468332071664,
-        "mean_r": -0.40104906335755885,
-        "pf": 0.5440765035582904
+        "n": 31630,
+        "win_rate": 0.33269048371798926,
+        "mean_r": -0.4165721666343937,
+        "pf": 0.5359905830973974
       }
     },
     "cost_r": null,
     "break_even": null
   },
-  "purged": 175,
+  "purged": 114,
   "costs": {
     "fee_rate": 0.0006,
     "slippage_rate": 0.0003,
